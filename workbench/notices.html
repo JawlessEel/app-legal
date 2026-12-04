@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workbench — Third-Party Notices</title>
+<style>
+:root { color-scheme: dark; --bg: #0c0e14; --card: #151924; --text: #e6eaf2; --muted: #9aa4b8; --accent: #4ea1ff; --border: #262d3d; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+main { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2, h3 { line-height: 1.25; margin-top: 1.6em; }
+h1 { margin-top: 0; font-size: 1.9rem; }
+.nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 14px 0; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.92rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+code { background: #1d2333; padding: 2px 6px; border-radius: 5px; font-size: 0.88em; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<nav class="nav">
+  <a href="../index.html">All Apps</a>
+  <a href="../support.html">Support</a>
+</nav>
+<h1>Workbench Third-Party Notices</h1>
+<p>Last updated: 3 December 2026</p>
+<p>The app includes or uses the open-source components below. Full licence texts should be accessible in-app (for example in Settings &gt; About / Acknowledgements) for App Store distribution.</p>
+<table>
+<tr><th>Component</th><th>Repository / Source</th><th>Licence</th><th>Notes</th></tr>
+<tr><td>Workbench source</td><td>JawlessEel/Workbench-iOS</td><td>MIT (see <code>LICENSE</code>)</td><td>First-party application code</td></tr>
+<tr><td>Citadel</td><td>orlandos-nl/Citadel (0.12.1)</td><td>MIT License</td><td>Native Swift SSH client</td></tr>
+<tr><td>SwiftTerm</td><td>migueldeicaza/SwiftTerm (1.99.5)</td><td>MIT License</td><td>VT100/xterm-256color terminal emulator</td></tr>
+<tr><td>SwiftNIO</td><td>apple/swift-nio (2.105.3)</td><td>Apache License 2.0</td><td>Event-driven networking</td></tr>
+<tr><td>SwiftNIO SSH</td><td>Wellz26/swift-nio-ssh (0.3.7)</td><td>Apache License 2.0</td><td>SSHv2 protocol implementation</td></tr>
+<tr><td>Swift Crypto</td><td>apple/swift-crypto (3.15.1)</td><td>Apache License 2.0</td><td>Cryptographic primitives</td></tr>
+<tr><td>Swift ASN.1</td><td>apple/swift-asn1 (1.7.6)</td><td>Apache License 2.0</td><td>ASN.1 / DER parsing</td></tr>
+<tr><td>Swift Collections</td><td>apple/swift-collections (1.7.7)</td><td>Apache License 2.0</td><td>Data structures</td></tr>
+<tr><td>Swift Atomics</td><td>apple/swift-atomics (1.3.1)</td><td>Apache License 2.0</td><td>Low-level atomics</td></tr>
+<tr><td>Swift Log</td><td>apple/swift-log (1.17.2)</td><td>Apache License 2.0</td><td>Logging API</td></tr>
+<tr><td>Swift System</td><td>apple/swift-system (1.9.0)</td><td>Apache License 2.0</td><td>Low-level system interfaces</td></tr>
+<tr><td>Swift Argument Parser</td><td>apple/swift-argument-parser (1.8.2)</td><td>Apache License 2.0</td><td>CLI parsing (transitive)</td></tr>
+<tr><td>BigInt</td><td>attaswift/BigInt (5.7.0)</td><td>MIT License</td><td>Arbitrary-precision integers for RSA</td></tr>
+<tr><td>swift-png</td><td>tayloraswift/swift-png (4.5.2)</td><td>MPL-2.0</td><td>Image decoding (SwiftTerm graphics)</td></tr>
+</table>
+<p>Apple, iPhone, iPad, Mac, CarPlay, Apple Watch, Siri, and Apple Intelligence are trademarks of Apple Inc. Other product names are trademarks of their owners. Their use here does not imply endorsement.</p>
+<footer>Aaron Watson &middot; <a href="mailto:jawlesseel@gmail.com">jawlesseel@gmail.com</a></footer>
+</main>
+</body>
+</html>
