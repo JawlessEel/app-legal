@@ -34,15 +34,15 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <a href="../support.html">Support</a>
 </nav>
 <h1>Transit Guide Privacy Policy</h1>
-<p>Effective date: 4 December 2026</p>
+<p>Effective date: 7 December 2026</p>
 <p>Transit Guide (&quot;the app&quot;, published as Transit Guide AW across iOS, iPadOS, watchOS, and macOS) is made by Aaron Watson (&quot;we&quot;, &quot;us&quot;). This policy explains what information the app handles, where it goes, how long it is kept, and the choices you have.</p>
 
 <h2>Summary</h2>
 <ul>
-  <li>The app has no accounts, no ads, no analytics and no tracking. We do not run servers that receive your data. We never sell your information or share it for advertising.</li>
-  <li>Your birth details, readings and history are stored on your device. Charts and the default Apple Intelligence readings are computed on your device.</li>
-  <li>Information leaves your device only when you use an optional feature that needs it. These are listed below. The app asks for your explicit permission before sending anything to an outside AI provider.</li>
-  <li>You can withdraw permissions and delete everything from inside the app. Open the Birth Chart &amp; Window panel (the slider button at the top of the main screen on iPhone, or the sidebar on iPad and Mac) and choose Legal &amp; Privacy.</li>
+  <li>The app has no accounts, no ads, no analytics, no tracking, and no external AI API integrations. We do not run servers that receive your data. We never sell your information or share it for advertising.</li>
+  <li>Your birth details, readings and history are stored on your device. Charts and Apple Intelligence readings are computed directly on your device.</li>
+  <li>Information leaves your device only when you choose to copy, save, or share an export, or when you use an optional feature listed below.</li>
+  <li>You can delete everything from inside the app. Open the Birth Chart &amp; Window panel (the slider button at the top of the main screen on iPhone, or the sidebar on iPad and Mac) and choose Legal &amp; Privacy.</li>
 </ul>
 
 <h2>Information stored on your device</h2>
@@ -51,8 +51,8 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <tr><td>Birth date, optional birth time and birth city with coordinates and time zone</td><td>Calculating your chart and transits</td><td>App storage and the app&#x27;s shared container (used by your widgets and Apple Watch)</td></tr>
   <tr><td>Daily readings, transit history, check-ins, notes and &quot;receipts&quot;</td><td>History, correlations and backtests</td><td>App storage and shared container</td></tr>
   <tr><td>A second person&#x27;s name and birth date that you enter for synastry</td><td>Comparing two charts</td><td>App storage</td></tr>
-  <tr><td>Preferences, and records of the consents you gave (with date and version)</td><td>Remembering your choices</td><td>App storage</td></tr>
-  <tr><td>API keys and tokens you add for optional services</td><td>Connecting to the services you chose</td><td>Apple Keychain on this device. Not synced to iCloud and cannot be restored to a different device.</td></tr>
+  <tr><td>Preferences, and records of the acknowledgments you gave (with date and version)</td><td>Remembering your choices</td><td>App storage</td></tr>
+  <tr><td>Optional API keys you add for market data or your own Skyfield server</td><td>Connecting to the optional service you chose</td><td>Apple Keychain on this device. Not synced to iCloud and cannot be restored to a different device.</td></tr>
 </table>
 <p>Only enter another person&#x27;s details if they have agreed to it.</p>
 
@@ -60,15 +60,14 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 <table>
   <tr><th>Feature (all optional unless noted)</th><th>What is sent</th><th>Sent to</th></tr>
   <tr><td>Birth city search</td><td>The text you type into the city search</td><td>Apple, through Apple Maps search (MapKit), under Apple&#x27;s privacy policy</td></tr>
-  <tr><td>Apple Intelligence readings (default)</td><td>Nothing leaves your device. Readings use Apple&#x27;s on-device model.</td><td>&mdash;</td></tr>
-  <tr><td>Outside AI Review</td><td>Only after you allow it for that provider and server (changing the server asks again): your chart positions (which can reveal your approximate birth date, and, if you entered a birth time, your approximate birth time and place), active transits and dates, your current reading, and the review instructions. Your typed birth date, city, history and notes are not sent. Your key for that provider is sent to sign in.</td><td>The AI provider you choose (for example Anthropic, OpenAI, Google, xAI, Mistral AI, Groq, DeepSeek, OpenRouter, Perplexity or Together AI), a server you run yourself (LM Studio or Ollama), or a custom endpoint you enter</td></tr>
+  <tr><td>Apple Intelligence readings</td><td>Nothing leaves your device. Readings use Apple&#x27;s on-device model.</td><td>&mdash;</td></tr>
+  <tr><td>Save, Copy &amp; Share</td><td>Only the chart images, readings, data tables or AI analysis bundles you choose to export</td><td>Wherever you send them using Apple&#x27;s native share sheet, Files, Photos or the clipboard</td></tr>
   <tr><td>Market data keys</td><td>Ticker symbols such as &quot;SPY&quot; and your API key for that provider. No personal information.</td><td>The market data provider you add a key for</td></tr>
   <tr><td>Mac backend (Skyfield server)</td><td>Birth date, optional time and coordinates, and the forecast window</td><td>The server address you enter, which you operate</td></tr>
-  <tr><td>Export &amp; Share</td><td>The files you choose to create</td><td>Wherever you send them using the system share sheet or Files</td></tr>
   <tr><td>Widgets and Apple Watch</td><td>Your birth profile, display settings and latest daily snapshot</td><td>Your own widgets and paired Apple Watch, through Apple&#x27;s App Group and WatchConnectivity</td></tr>
   <tr><td>Report a Problem / Contact Support</td><td>Whatever you write in the email, plus your email address</td><td>Us, by email, only if you send it. We use it only to answer you and fix problems, keep it only as long as needed for that, and delete it when you ask.</td></tr>
 </table>
-<p>Outside AI providers and market data providers process what they receive under their own terms and privacy policies, which may allow them to keep it for a period. They may process data in other countries. The consent screen links to each AI provider&#x27;s policy before you agree. You connect these services with your own account and key, and any fees they charge are between you and them.</p>
+<p>Optional market data providers process requests under their own terms and privacy policies, and any fees they charge are between you and them. Once you export or share a file through Apple&#x27;s share sheet, Files or the clipboard, the destination app or service handles it under its own terms.</p>
 
 <h2>Permissions</h2>
 <p>The app asks for these only when you use the related feature. You can change them at any time in your device&#x27;s Settings.</p>
@@ -79,31 +78,29 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 
 <h2>Your choices and controls</h2>
 <ul>
-  <li><strong>Withdraw AI permission:</strong> Birth Chart &amp; Window &rsaquo; Legal &amp; Privacy &rsaquo; Outside AI Permissions. You can withdraw it for one provider or all of them. The app will ask again before sending anything.</li>
   <li><strong>Remove keys:</strong> Birth Chart &amp; Window &rsaquo; API Keys.</li>
-  <li><strong>Delete all data:</strong> Birth Chart &amp; Window &rsaquo; Legal &amp; Privacy &rsaquo; Delete All My Data. This removes your profile, history, notes, partner details, preferences, consents and saved keys from this device, and tells your paired Apple Watch to erase its copy the next time it connects. It does not remove calendar events, photos or files you exported; delete those yourself. Settings return to their defaults.</li>
+  <li><strong>Delete all data:</strong> Birth Chart &amp; Window &rsaquo; Legal &amp; Privacy &rsaquo; Delete All My Data. This removes your profile, history, notes, partner details, preferences, acknowledgments and saved keys from this device, and tells your paired Apple Watch to erase its copy the next time it connects. It does not remove calendar events, photos or files you exported; delete those yourself. Settings return to their defaults.</li>
   <li><strong>Deleting the app</strong> removes its files and preferences. Saved keys can stay in the device Keychain after the app is deleted, so use Delete All My Data first if you want them gone.</li>
-  <li>To ask an outside provider to delete what it received, contact that provider directly. We never receive that data, so we cannot delete it for you.</li>
 </ul>
 
 <h2>Retention</h2>
 <p>Data stays on your device until you delete it. The history keeps the newest 400 days in its main file and moves older days to an archive file on the same device. We keep nothing about you, except emails you choose to send us (see above).</p>
 
 <h2>Children</h2>
-<p>The app is not directed to children under 13, and we do not knowingly handle information from children. Outside AI providers set their own minimum ages.</p>
+<p>The app is not directed to children under 13, and we do not knowingly handle information from children.</p>
 
 <h2>Security</h2>
-<p>Keys and tokens are stored in the Apple Keychain. Keys and chart data are sent only over encrypted HTTPS connections, or to a server on your own computer or local network that you set up. Requests that carry keys do not follow redirects to other websites. No method of storage or transmission is perfectly secure.</p>
+<p>Optional keys are stored in the Apple Keychain. Keys and chart data are sent only over encrypted HTTPS connections, or to a server on your own computer or local network that you set up. Requests that carry keys do not follow redirects to other websites. No method of storage or transmission is perfectly secure.</p>
 
 <h2>Your rights</h2>
 <p>Depending on where you live (for example under the GDPR or the CCPA/CPRA), you may have rights to access, correct, delete or move your personal information. Because the app keeps your data on your device, you can do all of this in the app. For anything else, contact us and we will respond within 30 days.</p>
 
 <h2>Changes to this policy</h2>
-<p>When we change this policy we will update the effective date. If a change affects how your information is shared, the app will ask you to review and accept it before continuing.</p>
+<p>When we change this policy we will update the effective date. If a change affects how your information is handled, the app will ask you to review and accept it before continuing.</p>
 
 <h2>Contact</h2>
-<p>Aaron Watson, <a href="mailto:jawlesseel@gmail.com">jawlesseel@gmail.com</a></p>
-<footer>Aaron Watson &middot; <a href="mailto:jawlesseel@gmail.com">jawlesseel@gmail.com</a></footer>
+<p>Aaron Watson, <a href="mailto:ajsummitridge@gmail.com">ajsummitridge@gmail.com</a></p>
+<footer>Aaron Watson &middot; <a href="mailto:ajsummitridge@gmail.com">ajsummitridge@gmail.com</a></footer>
 </main>
 </body>
 </html>
