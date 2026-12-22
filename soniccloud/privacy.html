@@ -28,52 +28,56 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 <main>
 <nav class="nav">
   <a href="../index.html">All Apps</a>
+  <a href="./privacy.html">Privacy Policy</a>
+  <a href="./terms.html">Terms of Use</a>
+  <a href="./notices.html">Third-Party Notices</a>
   <a href="../support.html">Support</a>
 </nav>
 <h1>SonicCloud Privacy Policy</h1>
-<p>Last updated: 27 November 2026</p>
+<p>Effective date: 22 December 2026</p>
 <p>SonicCloud (&quot;the app&quot;) is made by Aaron Watson (&quot;we&quot;, &quot;us&quot;). This policy explains what information the app handles, where it goes, and the choices you have.</p>
 <h2>Summary</h2>
-<p>Your music library and listening data stay on your device. The app has no server of its own. It connects to Google Drive and AI services only if you set them up.</p>
+<p>Your music library and listening data stay on your device. The app operates no developer server, no advertising SDKs, and no cross-app tracking (<code>NSPrivacyTracking = false</code>). It connects to Google Drive or external AI endpoints only if you explicitly set them up and consent.</p>
 <h2>Information the app handles</h2>
 <ul>
-<li>Audio files and folders you add (local, iCloud Drive or Google Drive), read to play and analyse them. Originals are never changed unless you approve a tag edit.</li>
-<li>Track analysis (BPM, key, loudness), playlists, ratings, play history and settings, stored on the device.</li>
-<li>A diagnostics log kept on the device; it leaves only if you share it.</li>
-<li>On-device Apple Intelligence (Foundation Models) runs on your device; Apple does not receive your prompts from this app.</li>
+<li>Audio files and folders you add (local, iCloud Drive or Google Drive), read to play and analyse them. Original audio files are never modified or deleted.</li>
+<li>On-device acoustic analysis (BPM, Camelot musical key, LUFS loudness), playlists, ratings, play/skip history and 10-band EQ settings, stored locally on your device (and synced via a shared cloud folder only if you link one).</li>
+<li>A local diagnostics log kept on your device; it leaves only if you export and share it yourself.</li>
+<li>On-device Apple Intelligence (Foundation Models) and NaturalLanguage embeddings run locally on your device; Apple does not receive your library prompts from this app.</li>
 </ul>
-<h2>Third-party services</h2>
-<p>The app talks to these services only when you use the feature that needs them. Each service handles your data under its own privacy policy and terms, and we do not control what it keeps.</p>
+<h2>Third-party and local network services</h2>
+<p>The app talks to external services only when you enable the feature that needs them. Before sending track metadata to a third-party cloud AI provider, SonicCloud asks for your explicit permission, which you can revoke at any time in the AI DJ tab.</p>
 <table>
 <tr><th>Service</th><th>When it is used</th><th>What is sent</th></tr>
-<tr><td>Google Drive (Google OAuth)</td><td>Only if you connect Google Drive</td><td>Your Google sign-in; requests to list and stream the audio files you pick</td></tr>
-<tr><td>Google Gemini API / OpenAI-compatible API</td><td>Only if you choose a cloud AI backend with your own key</td><td>Track titles, artists, tags and your playlist request</td></tr>
-<tr><td>LM Studio on your own computer</td><td>Only if you choose the LM Studio backend</td><td>Track titles, artists, tags and your playlist request</td></tr>
+<tr><td>Google Drive (Google OAuth 2.0 PKCE)</td><td>Only if you connect Google Drive</td><td>Your Google sign-in token (stored in Keychain); requests to list and stream your audio files</td></tr>
+<tr><td>User-configured Cloud AI API (OpenAI-compatible / Google Gemini)</td><td>Only if you choose a cloud AI backend, provide your own key/token, and confirm sharing</td><td>Candidate track titles, artists, BPM/key/genre tags and your playlist or organization prompt</td></tr>
+<tr><td>Local Network LLM Server (LM Studio / OpenAI-compatible LAN host)</td><td>Only if you select the Local Network AI backend</td><td>Candidate track titles, artists, tags and your playlist request over your own LAN/loopback host</td></tr>
 </table>
-<p>When you send content to a third-party AI provider, the app sends the text, files or images you include in that request. The app asks for, or relies on, your explicit choice of provider before sending anything, and you can switch to an on-device option where one exists.</p>
 <h2>Google user data</h2>
-<p>If you connect a Google account, the app uses Google APIs only to provide the features you see in the app. The app&#x27;s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is not sold, not used for advertising, and not shared with anyone except as needed to provide the feature you asked for. You can disconnect at any time in the app or at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</p>
+<p>If you connect a Google account, the app uses Google APIs only to provide the Drive browsing and streaming features you invoke. The app&#x27;s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is not sold, not used for advertising, and not shared with third parties. You can disconnect at any time in the app or at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</p>
 <h2>Permissions</h2>
-<p>The app asks for these permissions only when a feature needs them. You can change them at any time in Settings.</p>
+<p>The app asks for system permissions only when a feature you trigger needs them:</p>
 <ul>
-<li>Local Network: reaching LM Studio on your own computer.</li>
-<li>Microphone: only if a feature listens to live audio.</li>
+<li><strong>User-Selected Files &amp; Folders:</strong> accessing local or iCloud Drive music folders you pick.</li>
+<li><strong>Local Network:</strong> connecting to an LM Studio or OpenAI-compatible AI server on your own computer when you test or run Local Network AI.</li>
 </ul>
+<h2>TestFlight diagnostics and support</h2>
+<p>When installed via Apple TestFlight, Apple may collect crash logs, MetricKit hang reports, and voluntary beta feedback under Apple&#x27;s TestFlight privacy policy. We use crash and feedback reports solely to fix bugs.</p>
 <h2>Storage, retention and deletion</h2>
-<p>Your data is stored on your device, inside the app&#x27;s own storage. We do not keep a copy. Deleting the app deletes its data from the device.</p>
+<p>Your catalog and preferences are stored inside the app&#x27;s local sandbox on your device. You can clear cached cloud audio on the Cloud Drives tab or delete the app to remove its local storage.</p>
 <h2>Tracking, advertising and sale of data</h2>
 <p>The app has no advertising, no analytics SDKs and no tracking across apps or websites. We do not sell or share personal information for advertising.</p>
 <h2>Children</h2>
 <p>The app is not directed to children under 13, and we do not knowingly collect information from children.</p>
 <h2>Security</h2>
-<p>Credentials you enter (such as API keys or sign-in tokens) are stored in the Apple Keychain on your device. Network connections to outside services use HTTPS.</p>
+<p>Credentials you enter (such as API keys or OAuth tokens) are stored in the Apple Keychain on your device. External API connections use HTTPS.</p>
 <h2>Your rights</h2>
-<p>Because we do not run servers that hold your personal information, most requests (access, correction, deletion) are handled by deleting data in the app or removing the app. For anything else, or for questions under laws such as the GDPR or the California Consumer Privacy Act, contact us and we will respond within 30 days.</p>
+<p>Because we do not run servers holding your personal information, access, correction and deletion are controlled directly on your device. For any privacy inquiry under GDPR, CCPA/CPRA or other laws, contact us and we will respond within 30 days.</p>
 <h2>Changes to this policy</h2>
-<p>If the app&#x27;s handling of information changes, we will update this policy and the date above before the change takes effect.</p>
+<p>If the app&#x27;s handling of information changes, we will update this policy and the effective date above before the change takes effect.</p>
 <h2>Contact</h2>
-<p>Aaron Watson, jawlesseel@gmail.com</p>
-<footer>Aaron Watson &middot; <a href="mailto:jawlesseel@gmail.com">jawlesseel@gmail.com</a></footer>
+<p>Aaron Watson, <a href="mailto:ajsummitridge@gmail.com">ajsummitridge@gmail.com</a></p>
+<footer>Aaron Watson &middot; <a href="mailto:ajsummitridge@gmail.com">ajsummitridge@gmail.com</a></footer>
 </main>
 </body>
 </html>
